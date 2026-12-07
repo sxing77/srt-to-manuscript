@@ -1,0 +1,4 @@
+interface:
+  display_name: "SRT 字幕校对成稿"
+  short_description: "用视频核对字幕疑点，生成分段标红的 Word 校对稿和确认版 PDF"
+  default_prompt: "请用 $srt-to-manuscript 把指定目录的字幕整理成可复核的文稿。"
